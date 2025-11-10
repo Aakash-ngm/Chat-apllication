@@ -1,0 +1,93 @@
+Develop a real-time chat application that runs on localhost, allowing multiple users to communicate instantly. The application will use TCP for reliable message delivery and UDP for fast notifications such as typing indicators and online/offline status. Users can register, log in, and chat through a minimalistic interface. User credentials and optional chat history will be stored locally using SQLite or JSON.
+
+Key Features:
+
+User Authentication:
+
+Register and log in with unique usernames and passwords.
+
+Secure credential storage with password hashing.
+
+Prevent duplicate usernames and unauthorized access.
+
+Minimal UI Design:
+
+Login Page: Username and password input, Login and Register buttons.
+
+Chat Interface:
+
+Online users list (top or side panel).
+
+Scrollable chat area (middle).
+
+Message input box and Send button (bottom).
+
+Subtle UDP notifications for typing and online/offline status.
+
+Neutral colors and minimal design for clarity.
+
+Real-Time Messaging with TCP & UDP:
+
+TCP: Reliable message delivery.
+
+UDP: Lightweight notifications for typing indicators or online/offline status.
+
+Server supports multiple clients using multithreading or asyncio.
+
+Backend Implementation:
+
+Python server with TCP sockets for messages and UDP sockets for notifications.
+
+Handles concurrent clients, message routing, and online user tracking.
+
+Database / Storage:
+
+Stores user credentials and optional chat history using SQLite or JSON files.
+
+Secure password storage with hashing techniques.
+
+Optional Enhancements:
+
+Timestamps for messages.
+
+Group chat functionality.
+
+File or image sharing.
+
+Color-coded messages for different users.
+
+Technology Stack:
+
+Frontend: Python Tkinter (GUI) or minimal HTML/CSS/JS web interface.
+
+Backend: Python with TCP/UDP sockets, multithreading/asyncio.
+
+Database: SQLite or JSON for lightweight local storage.
+
+Deployment: Localhost on Replit (server and multiple clients can run in separate tabs).
+
+Workflow:
+
+User opens the app → sees login page.
+
+User logs in → backend validates credentials.
+
+Successful login → opens chat interface with online users displayed.
+
+User sends message → delivered via TCP.
+
+Typing and online/offline updates → transmitted via UDP.
+
+Server routes messages and notifications in real-time.
+
+Optional: chat history stored locally for later retrieval.
+
+UI Minimization Guidelines:
+
+Keep login page simple with only essential fields.
+
+Chat interface divided into three sections: online users, message area, input box.
+
+Notifications subtle and non-intrusive.
+
+Neutral color palette and clean, responsive layout.
